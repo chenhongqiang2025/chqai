@@ -1,4 +1,4 @@
-# 陳宏强AI (CHQ AI) - 完整技术规格与资源清单
+# CHQ AI (CHQ AI) - 完整技术规格与资源清单
 
 > **来源站点**: `https://aifc.lk666.ai/zh-CN`
 > **分析日期**: 2026-07-03
@@ -801,7 +801,7 @@ qwen.svg, step.svg, suno.png, vidu-icon.svg, vidu.svg, weigui.svg
 
 | Key | 中文 (zh) | 英文 (en) |
 |-----|----------|----------|
-| logo | 陳宏强AI | Richard Chen AI |
+| logo | CHQ AI | Richard Chen AI |
 | ns | 客服 | Support |
 | nd | 开发者 | Developers |
 | nstart | 开始使用 | Get Started |
@@ -842,7 +842,7 @@ qwen.svg, step.svg, suno.png, vidu-icon.svg, vidu.svg, weigui.svg
 | cd | 30+ 顶尖模型 / AI 智能体... | 30+ top models / AI agents... |
 | cr | 立即注册 | Register Now |
 | cc | 联系客服 | Contact Support |
-| fd | 陳宏强AI - 企业级 AI 接口服务平台 | Richard Chen AI — Enterprise-grade... |
+| fd | CHQ AI - 企业级 AI 接口服务平台 | Richard Chen AI — Enterprise-grade... |
 | fl1 | 联系客服 | Contact Support |
 | fl2 | 举报与反馈 | Report & Feedback |
 | fl3 | 隐私政策 | Privacy Policy |
@@ -959,4 +959,4 @@ npx serve .
 
 ---
 
-*文档结束 - 陳宏强AI ©2026 Richard Chen - All Rights Reserved*
+*文档结束 - CHQ AI ©2026 Richard Chen - All Rights Reserved*
