@@ -2,7 +2,7 @@
 
 > **来源站点**: `https://aifc.lk666.ai/zh-CN`
 > **分析日期**: 2026-07-03
-> **品牌归属**: chenhongqiang (Richard Chen) - ©2026 All Rights Reserved
+> **品牌归属**: Richard Chen - ©2026 All Rights Reserved
 > **项目需求**: 单HTML文件实现 + CHQAI品牌替换 + 100%复刻原站细节
 
 ---
